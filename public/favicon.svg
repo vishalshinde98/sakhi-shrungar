@@ -1,0 +1,8 @@
+<svg aria-hidden="true" class="w-9 h-9 shrink-0" fill="none" viewbox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+<path d="M20 4C16 12 16 22 20 28C24 22 24 12 20 4Z" fill="#C2185B"></path>
+<path d="M18 27C11 23 8 15 10 9C14 13 17 20 18 27Z" fill="#C2185B" opacity="0.88"></path>
+<path d="M22 27C29 23 32 15 30 9C26 13 23 20 22 27Z" fill="#C2185B" opacity="0.88"></path>
+<path d="M16 29C9 29 4 23 4 17C9 19 13 23 16 29Z" fill="#D4AF37"></path>
+<path d="M24 29C31 29 36 23 36 17C31 19 27 23 24 29Z" fill="#D4AF37"></path>
+<path d="M10 33C16 36 24 36 30 33" stroke="#D4AF37" stroke-linecap="round" stroke-width="1.8"></path>
+</svg>

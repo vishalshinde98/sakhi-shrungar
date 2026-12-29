@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## App architecture
+- Use TanStack Start with the supplied Stitch design and local typed product catalogue; keep shared shopping controls reusable.
+- Cloud stores guest shopping sessions behind an HttpOnly capability cookie and contact submissions behind insert-only RLS; localStorage may mirror bag data as a cache, never as the authoritative store.
