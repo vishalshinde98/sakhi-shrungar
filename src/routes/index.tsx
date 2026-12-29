@@ -217,7 +217,7 @@ function Home() {
                 text: "Ordered the Rani Gold bridal bangles and the Velvet Magenta lipstick for my sister’s sangeet. Both looked rich and stayed comfortable all evening.",
               },
               {
-                name: "Sayali Pawar Deshmukh",
+                name: "Sayali Pawar",
                 place: "Pune, Maharashtra",
                 text: "The Kundan Pearl Jhumkas are lightweight enough for office wear yet festive for family pujas. WhatsApp order confirmation was super quick.",
               },
